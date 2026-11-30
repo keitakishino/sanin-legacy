@@ -37,7 +37,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 # Pin json below 3.0: breaks session/param handling in request specs on Rails 8.1.3.1
 # (ArgumentError: wrong number of arguments) when pulled in transitively. Remove once
 # Rails is upgraded to a version compatible with json 3.x.
-gem "json", "~> 3.1"
+gem "json", "~> 3.2"
 
 # 日本語ロケールの日付・曜日・月名・エラーメッセージを供給する [https://github.com/svenfuchs/rails-i18n]
 # これが無いと ja.date.formats.long などが未定義になり、本番（fallbacks = true）では l() が例外を投げる
